@@ -19,6 +19,10 @@ Um projeto pessoal de estudo e uso próprio, criado com assistência de IA. Ele 
 - Web Speech API (síntese e reconhecimento de voz no navegador)
 - Open-Meteo (dados de clima)
 
+## O que aprendi / relação com segurança de IA
+
+Construindo e usando este painel todos os dias, aprendi na prática como uma aplicação com IA generativa funciona de ponta a ponta: a voz vira texto, o texto é interpretado pela IA e a interpretação vira resposta e ação no painel. Desenhei prompts e fluxos de conversa com o assistente, testei limites e respostas diante de pedidos inesperados ou ambíguos e pensei na privacidade dos dados pessoais desde o desenho do app — por isso a versão pública não chama o assistente nem expõe informações minhas. É experiência de projeto pessoal e estudo, não testes adversariais profissionais nem trabalho na área; é a mentalidade de observar e testar como a IA se comporta que levo para os meus estudos em segurança de IA.
+
 ## Nota honesta
 
 Este é um projeto pessoal de estudo e uso próprio, criado com assistência de IA. A versão que uso no dia a dia é privada; esta cópia pública não chama o assistente e não contém dados pessoais. O objetivo aqui é documentar o que construí, o que aprendi no processo e como uso a IA como ferramenta de criação no meu cotidiano.
