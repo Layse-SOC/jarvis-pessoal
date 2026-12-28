@@ -9,7 +9,7 @@ Um projeto pessoal de estudo e uso próprio, criado com assistência de IA. Ele 
 ## O que faz
 
 - **Holograma e standby:** núcleo holográfico animado que reage ao estado do painel (em espera, ouvindo e falando).
-- **Ritual de despertar:** ao acordar o painel, ele cumprimenta com "Bom dia, lobinho, acorda!" e apresenta um briefing falado do dia, com o clima de Fortaleza, o andamento das minhas candidaturas, o laboratório de estudos em SOC e as notícias do dia.
+- **Ritual de despertar:** ao acordar o painel, ele cumprimenta com "Bom dia, Jarvis, acorda!" e apresenta um briefing falado do dia, com o clima de Fortaleza, o andamento das minhas candidaturas, o laboratório de estudos em SOC e as notícias do dia.
 - **Módulos de organização:** objetivos, notas e foco, para acompanhar metas, registrar ideias e manter a concentração nos estudos.
 - **Conversa por voz e texto:** interação com o assistente por texto e por voz — reconhecimento de voz no Edge/Chrome e, no Opera GX, ditado pelo atalho Win+H do Windows.
 
